@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DoctorQDent: atención dental cercana, moderna y personalizada en Lima. Conoce nuestros servicios y agenda tu cita.">
+  <meta name="theme-color" content="#1459a6">
+  <title>DoctorQDent | Sonrisas que hablan por ti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/chatbot.css">
+  <script src="./js/assistant-service.js" defer></script>
+  <script src="./js/chatbot.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <div class="announcement"><span class="announcement-dot"></span> Tu sonrisa merece atención experta. <strong>Evaluación inicial desde S/ 35</strong> <a href="#planes">Conoce más <span aria-hidden="true">→</span></a></div>
+  <header class="site-header" id="inicio">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="DoctorQDent, ir al inicio">
+        <span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5c-5.8-4-14.3-.3-14.3 8.1 0 8.7 5.5 21.7 10.1 21.7 2.5 0 2.1-8.5 4.2-8.5s1.7 8.5 4.2 8.5c4.6 0 10.1-13 10.1-21.7C34.3 4.7 25.8 1 20 5Z" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linejoin="round"/><path d="M20 9v12M14 15h12" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/></svg></span>
+        <span class="brand-name">Doctor<span>Q</span>Dent<small>ODONTOLOGÍA INTEGRAL</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#servicios">Servicios</a><a href="#planes">Planes</a><a href="#equipo">Especialistas</a><a href="#nosotros">Nosotros</a><a href="#faq">Preguntas frecuentes</a>
+      </div>
+      <a class="btn btn-primary nav-cta" href="#agenda">Agenda tu cita <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-pad">
+      <div class="hero-glow"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> CUIDAMOS DE TU SONRISA</div>
+          <h1>Una sonrisa sana.<br><span>Una vida más segura.</span></h1>
+          <p class="hero-lead">Tu salud bucal en manos expertas. Atención personalizada, tecnología moderna y un equipo que te acompaña en cada paso.</p>
+          <div class="hero-actions"><a class="btn btn-primary btn-lg" href="#agenda">Reserva tu evaluación <span aria-hidden="true">→</span></a><a class="btn btn-quiet btn-lg" href="#servicios"><span class="play-icon">▶</span> Explorar servicios</a></div>
+          <div class="hero-proof">
+            <div class="avatar-stack"><span>DQ</span><span>+</span><span>20</span></div>
+            <div><strong>Más de 20 años</strong><small>de experiencia y confianza</small></div>
+            <div class="proof-divider"></div>
+            <div class="rating"><span>★★★★★</span><small>Atención que se nota</small></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-wrap"><img src="./assets/images/hero-clinic.png" alt="Dentista conversando con una paciente en un consultorio dental moderno"></div>
+          <div class="floating-note note-top"><span class="note-icon">✦</span><div><strong>Atención cercana</strong><small>Tu comodidad es primero</small></div></div>
+          <div class="floating-note note-bottom"><span class="note-check">✓</span><div><strong>Profesionales expertos</strong><small>Planes a tu medida</small></div></div>
+          <div class="hero-orbit"></div>
+        </div>
+      </div>
+      <div class="container trust-strip"><span>SONRISAS CONFIABLES</span><i></i><span>ATENCIÓN PERSONALIZADA</span><i></i><span>TECNOLOGÍA MODERNA</span><i></i><span>PLANES FLEXIBLES</span></div>
+    </section>
+
+    <section class="stats-band">
+      <div class="container stats-grid">
+        <div><strong>+20</strong><span>Años de experiencia</span></div><div><strong>4.9<span class="star">★</span></strong><span>Experiencia de atención</span></div><div><strong>100%</strong><span>Enfoque personalizado</span></div><div><strong>1:1</strong><span>Atención para cada sonrisa</span></div>
+      </div>
+    </section>
+
+    <section class="section-pad services-section" id="servicios">
+      <div class="container">
+        <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> LO QUE NECESITAS</div><h2>Tu salud bucal, <span>en buenas manos.</span></h2><p>Desde una limpieza preventiva hasta tratamientos especializados, encuentra la atención que buscas.</p></div><a class="text-link" href="#agenda">Consultar disponibilidad <span>→</span></a></div>
+        <div class="service-toolbar"><label class="search-box"><span aria-hidden="true">⌕</span><input type="search" id="serviceSearch" placeholder="Buscar un servicio..." aria-label="Buscar servicios"></label><div class="filter-chips" role="group" aria-label="Filtrar servicios"><button class="chip active" data-filter="todos">Todos</button><button class="chip" data-filter="prevencion">Prevención</button><button class="chip" data-filter="estetica">Estética</button><button class="chip" data-filter="tratamiento">Tratamientos</button></div></div>
+        <div class="services-grid" id="servicesGrid">
+          <article class="service-card" data-category="prevencion" data-search="limpieza dental profilaxis prevención"><div class="service-art art-clean"><span>✧</span><small>01 / PREVENCIÓN</small></div><div class="service-body"><div class="service-icon">✦</div><h3>Limpieza dental</h3><p>Elimina placa y sarro para mantener tus dientes y encías saludables.</p><div class="service-foot"><strong>Desde S/ 90</strong><button class="round-arrow book-service" data-service="Limpieza dental" aria-label="Agendar limpieza dental">↗</button></div></div></article>
+          <article class="service-card" data-category="estetica" data-search="blanqueamiento dental estética sonrisa"><div class="service-art art-white"><span>✧</span><small>02 / ESTÉTICA</small></div><div class="service-body"><div class="service-icon">✧</div><h3>Blanqueamiento</h3><p>Realza el tono natural de tu sonrisa con una evaluación profesional.</p><div class="service-foot"><strong>Desde S/ 350</strong><button class="round-arrow book-service" data-service="Blanqueamiento dental" aria-label="Agendar blanqueamiento">↗</button></div></div></article>
+          <article class="service-card" data-category="tratamiento" data-search="ortodoncia brackets alineación"><div class="service-art art-ortho"><span>⌁</span><small>03 / TRATAMIENTO</small></div><div class="service-body"><div class="service-icon">⌁</div><h3>Ortodoncia</h3><p>Alternativas para alinear tus dientes y mejorar tu mordida.</p><div class="service-foot"><strong>Evaluación desde S/ 50</strong><button class="round-arrow book-service" data-service="Evaluación de ortodoncia" aria-label="Agendar ortodoncia">↗</button></div></div></article>
+          <article class="service-card" data-category="tratamiento" data-search="curaciones restauraciones resina caries"><div class="service-art art-care"><span>＋</span><small>04 / TRATAMIENTO</small></div><div class="service-body"><div class="service-icon">＋</div><h3>Curaciones</h3><p>Restauraciones dentales para tratar caries y recuperar funcionalidad.</p><div class="service-foot"><strong>Desde S/ 100</strong><button class="round-arrow book-service" data-service="Curaciones dentales" aria-label="Agendar curación">↗</button></div></div></article>
+          <article class="service-card" data-category="estetica" data-search="diseño sonrisa carillas estética"><div class="service-art art-smile"><span>⌣</span><small>05 / ESTÉTICA</small></div><div class="service-body"><div class="service-icon">⌣</div><h3>Diseño de sonrisa</h3><p>Planifica cambios estéticos de acuerdo con tus facciones y objetivos.</p><div class="service-foot"><strong>Previa evaluación</strong><button class="round-arrow book-service" data-service="Diseño de sonrisa" aria-label="Consultar diseño de sonrisa">↗</button></div></div></article>
+          <article class="service-card" data-category="prevencion" data-search="evaluación diagnóstico consulta odontológica"><div class="service-art art-check"><span>◎</span><small>06 / PREVENCIÓN</small></div><div class="service-body"><div class="service-icon">◎</div><h3>Evaluación dental</h3><p>Conoce el estado de tu salud bucal y recibe una orientación clara.</p><div class="service-foot"><strong>Desde S/ 35</strong><button class="round-arrow book-service" data-service="Evaluación dental" aria-label="Agendar evaluación dental">↗</button></div></div></article>
+        </div>
+        <p class="disclaimer">*Precios referenciales para esta demostración. El costo final depende de la evaluación clínica.</p>
+      </div>
+    </section>
+
+    <section class="plans-section section-pad" id="planes">
+      <div class="container">
+        <div class="center-heading"><div class="eyebrow"><span class="eyebrow-line"></span> CUIDARTE ES MÁS FÁCIL</div><h2>Planes pensados <span>para ti.</span></h2><p>Opciones referenciales para que organizar tu cuidado dental sea sencillo.</p></div>
+        <div class="plans-grid">
+          <article class="plan-card"><div class="plan-top"><span class="plan-label">ESENCIAL</span><span class="plan-symbol">✦</span></div><h3>Sonrisa Preventiva</h3><p>Para mantener tu salud bucal al día.</p><div class="plan-price"><strong>S/ 149</strong><span>/ paquete</span></div><ul><li>Evaluación odontológica</li><li>Limpieza dental básica</li><li>Orientación de higiene oral</li></ul><button class="btn btn-outline full plan-select" data-plan="Sonrisa Preventiva">Me interesa este plan <span>→</span></button></article>
+          <article class="plan-card plan-featured"><div class="popular-tag">MÁS ELEGIDO</div><div class="plan-top"><span class="plan-label">INTEGRAL</span><span class="plan-symbol">✧</span></div><h3>Sonrisa Plus</h3><p>Un cuidado completo para tu sonrisa.</p><div class="plan-price"><strong>S/ 249</strong><span>/ paquete</span></div><ul><li>Evaluación odontológica</li><li>Limpieza dental</li><li>Fluorización (según evaluación)</li><li>Control preventivo</li></ul><button class="btn btn-primary full plan-select" data-plan="Sonrisa Plus">Elegir este plan <span>→</span></button></article>
+          <article class="plan-card"><div class="plan-top"><span class="plan-label">UNIVERSITARIO</span><span class="plan-symbol">⌁</span></div><h3>Sonrisa Joven</h3><p>Una alternativa accesible para estudiantes.</p><div class="plan-price"><strong>S/ 119</strong><span>/ paquete</span></div><ul><li>Evaluación odontológica</li><li>Limpieza básica</li><li>Consejos personalizados</li><li>Horario sujeto a disponibilidad</li></ul><button class="btn btn-outline full plan-select" data-plan="Sonrisa Joven">Me interesa este plan <span>→</span></button></article>
+        </div>
+        <p class="disclaimer center">Planes y precios ficticios de demostración. Los procedimientos se indican únicamente tras una evaluación profesional.</p>
+      </div>
+    </section>
+
+    <section class="section-pad team-section" id="equipo">
+      <div class="container team-grid">
+        <div class="team-visual"><div class="team-photo"><div class="doctor-placeholder"><span>DQ</span><small>DOCTORQ DENT</small></div></div><div class="experience-stamp"><strong>20<span>+</span></strong><small>AÑOS DE<br>EXPERIENCIA</small></div></div>
+        <div class="team-copy"><div class="eyebrow"><span class="eyebrow-line"></span> CONOCE A NUESTRO EQUIPO</div><h2>Personas que cuidan <span>de personas.</span></h2><p>Creemos que una buena experiencia dental empieza escuchándote. Nuestro equipo combina experiencia, actualización profesional y un trato cálido para que te sientas en confianza.</p><div class="team-points"><div><span>✓</span><p><strong>Atención personalizada</strong><small>Un plan según tus necesidades y objetivos.</small></p></div><div><span>✓</span><p><strong>Explicaciones claras</strong><small>Te acompañamos para que decidas informado.</small></p></div><div><span>✓</span><p><strong>Enfoque preventivo</strong><small>Tu bienestar bucal a largo plazo es prioridad.</small></p></div></div><a class="btn btn-primary" href="#agenda">Conoce nuestros horarios <span>→</span></a></div>
+      </div>
+    </section>
+
+    <section class="why-section section-pad" id="nosotros">
+      <div class="container">
+        <div class="center-heading"><div class="eyebrow"><span class="eyebrow-line"></span> ¿POR QUÉ DOCTORQDENT?</div><h2>Tu visita, una experiencia <span>diferente.</span></h2><p>Queremos que cada visita sea clara, cómoda y pensada alrededor de ti.</p></div>
+        <div class="benefits-grid"><article><span class="benefit-icon">♡</span><h3>Trato cercano</h3><p>Escuchamos tus dudas y te explicamos cada alternativa con claridad.</p></article><article><span class="benefit-icon">◈</span><h3>Experiencia profesional</h3><p>Más de dos décadas acompañando el cuidado de sonrisas en Lima.</p></article><article><span class="benefit-icon">◷</span><h3>Horarios coordinados</h3><p>Consulta la disponibilidad de nuestros especialistas antes de venir.</p></article><article><span class="benefit-icon">◇</span><h3>Precios transparentes</h3><p>Conoce los precios referenciales y recibe una cotización clara.</p></article></div>
+      </div>
+    </section>
+
+    <section class="booking-section section-pad" id="agenda">
+      <div class="container booking-card">
+        <div class="booking-copy"><div class="eyebrow light"><span class="eyebrow-line"></span> TU PRÓXIMO PASO</div><h2>¿Listo para cuidar <span>tu sonrisa?</span></h2><p>Cuéntanos qué necesitas. Elige un especialista y un horario de referencia para simular tu solicitud de cita.</p><div class="booking-contact"><span>✆</span><div><small>¿Prefieres conversar?</small><strong>+51 900 000 000</strong></div></div><small class="booking-note">Contacto ficticio para demostración.</small></div>
+        <form class="booking-form" id="bookingForm">
+          <h3>Solicita una cita</h3><p>Completa tus datos y revisa tu solicitud.</p>
+          <label>Nombre completo<input name="name" type="text" placeholder="Ej. Alex García" required minlength="3" autocomplete="name"></label>
+          <div class="form-row"><label>Correo electrónico<input name="email" type="email" placeholder="tu@correo.com" required autocomplete="email"></label><label>Celular<input name="phone" type="tel" placeholder="999 999 999" required pattern="[0-9+\s-]{7,15}" autocomplete="tel"></label></div>
+          <div class="form-row"><label>Servicio<select name="service" id="bookingService" required><option value="">Selecciona un servicio</option><option>Evaluación dental</option><option>Limpieza dental</option><option>Blanqueamiento dental</option><option>Evaluación de ortodoncia</option><option>Curaciones dentales</option><option>Diseño de sonrisa</option></select></label><label>Especialista<select name="dentist" required><option value="">Selecciona</option><option>Dra. Valeria Torres</option><option>Dr. Mateo Rivas</option><option>Dra. Camila Paredes</option></select></label></div>
+          <div class="form-row"><label>Fecha preferida<input type="date" name="date" id="bookingDate" required></label><label>Horario<select name="time" required><option value="">Selecciona</option><option>09:00 - 10:00</option><option>10:00 - 11:00</option><option>11:00 - 12:00</option><option>15:00 - 16:00</option><option>16:00 - 17:00</option></select></label></div>
+          <button class="btn btn-primary full" type="submit">Enviar solicitud de demostración <span>→</span></button><small class="form-legal">Esta es una demostración. No se enviarán datos ni se reservará una cita real.</small>
+        </form>
+      </div>
+    </section>
+
+    <section class="faq-section section-pad" id="faq">
+      <div class="container faq-grid"><div><div class="eyebrow"><span class="eyebrow-line"></span> ¿TIENES DUDAS?</div><h2>Resolvemos tus <span>preguntas.</span></h2><p>Si necesitas más información, Denty puede orientarte desde el chat.</p><button class="btn btn-outline" id="askDenty">Preguntar a Denty <span>↗</span></button></div><div class="faq-list">
+        <article class="faq-item"><button class="faq-question" aria-expanded="false">¿Necesito una evaluación antes de iniciar un tratamiento?<span>+</span></button><div class="faq-answer"><p>Sí. La evaluación permite conocer tu situación y recomendar alternativas adecuadas. El tratamiento y su costo final se definen con el profesional.</p></div></article>
+        <article class="faq-item"><button class="faq-question" aria-expanded="false">¿Los precios publicados son definitivos?<span>+</span></button><div class="faq-answer"><p>No. Son precios referenciales de este prototipo. El costo real depende de la evaluación y del plan de tratamiento indicado.</p></div></article>
+        <article class="faq-item"><button class="faq-question" aria-expanded="false">¿Puedo elegir al especialista?<span>+</span></button><div class="faq-answer"><p>Puedes indicar tu preferencia en el formulario de solicitud. La atención está sujeta a la disponibilidad del especialista.</p></div></article>
+        <article class="faq-item"><button class="faq-question" aria-expanded="false">¿Atienden a estudiantes universitarios?<span>+</span></button><div class="faq-answer"><p>La propuesta incluye alternativas referenciales para jóvenes y estudiantes. Consulta las condiciones y horarios al coordinar tu atención.</p></div></article>
+        <article class="faq-item"><button class="faq-question" aria-expanded="false">¿Cómo puedo cambiar o cancelar una cita?<span>+</span></button><div class="faq-answer"><p>En una operación real, puedes comunicarte con recepción para coordinar cambios. En este prototipo, las solicitudes no generan reservas reales.</p></div></article>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacto"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-light" href="#inicio"><span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5c-5.8-4-14.3-.3-14.3 8.1 0 8.7 5.5 21.7 10.1 21.7 2.5 0 2.1-8.5 4.2-8.5s1.7 8.5 4.2 8.5c4.6 0 10.1-13 10.1-21.7C34.3 4.7 25.8 1 20 5Z" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linejoin="round"/><path d="M20 9v12M14 15h12" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/></svg></span><span class="brand-name">Doctor<span>Q</span>Dent<small>ODONTOLOGÍA INTEGRAL</small></span></a><p>Más de 20 años cuidando sonrisas con profesionalismo, cercanía y dedicación.</p></div><div><h4>Explora</h4><a href="#servicios">Servicios</a><a href="#planes">Planes</a><a href="#equipo">Especialistas</a><a href="#faq">Preguntas frecuentes</a></div><div><h4>Contáctanos</h4><p>Av. Ejemplo 123, Lima, Perú</p><p>+51 900 000 000</p><p>hola@doctorqdent.demo</p></div><div><h4>Horario referencial</h4><p>Lun. – Vie. · 9:00 a. m. – 7:00 p. m.</p><p>Sáb. · 9:00 a. m. – 2:00 p. m.</p><div class="socials"><a href="#contacto" aria-label="Facebook">f</a><a href="#contacto" aria-label="Instagram">◎</a><a href="#contacto" aria-label="TikTok">♪</a></div></div></div><div class="container footer-bottom"><span>© 2026 DoctorQDent. Prototipo demostrativo.</span><div><a href="#privacidad" class="policy-link">Política de privacidad</a><a href="#terminos" class="policy-link">Términos y condiciones</a></div></div><p class="demo-footer">Los datos comerciales, precios, horarios y canales de contacto mostrados son ficticios y se incluyen únicamente con fines de demostración.</p></footer>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+  <div class="modal-backdrop" id="confirmationModal" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="closeModal" aria-label="Cerrar">×</button><div class="modal-success">✓</div><h2 id="modalTitle">¡Solicitud preparada!</h2><p id="modalMessage">Esta demostración no ha reservado una cita real.</p><div class="modal-summary" id="modalSummary"></div><button class="btn btn-primary full" id="modalDone">Entendido</button></section></div>
+
+  <button class="chat-launcher" id="chatLauncher" aria-label="Abrir chat con Denty" aria-expanded="false"><span class="launcher-spark">✦</span><span class="chat-launcher-icon">☏</span><span class="launcher-label">¿Necesitas ayuda?</span></button>
+  <section class="chat-window" id="chatWindow" aria-label="Chat con Denty" aria-hidden="true">
+    <header class="chat-header"><div class="denty-avatar">D<span>✦</span></div><div class="chat-header-copy"><strong>Denty</strong><small><i></i> Asistente virtual · En línea</small></div><button class="chat-new" id="newChat" title="Nueva conversación" aria-label="Iniciar nueva conversación">↻</button><button class="chat-close" id="chatClose" aria-label="Cerrar chat">×</button></header>
+    <div class="chat-disclaimer">Asistente de demostración · Respuestas automatizadas</div>
+    <div class="chat-messages" id="chatMessages" aria-live="polite"><div class="message assistant-message"><div class="message-avatar">D</div><div class="bubble-wrap"><div class="bubble">¡Holaaa! 👋 Soy <strong>Denty</strong>, tu asistente de DoctorQDent. ¿Qué te gustaría conocer hoy?</div><small class="message-time">Ahora</small></div></div><div class="quick-prompts" id="quickPrompts"><button>¿Qué servicios ofrecen?</button><button>¿Qué planes y precios tienen?</button><button>Quiero agendar una cita</button><button>¿Qué horarios manejan?</button></div></div>
+    <div class="typing-row" id="typingRow" hidden><span></span><span></span><span></span><small>Denty está escribiendo</small></div>
+    <form class="chat-input-area" id="chatForm"><label class="sr-only" for="chatInput">Escribe tu mensaje</label><input id="chatInput" type="text" placeholder="Escribe tu consulta..." maxlength="500" autocomplete="off"><button type="submit" id="chatSend" aria-label="Enviar mensaje">↑</button></form><div class="chat-footnote">Denty puede equivocarse. Confirma la información con el consultorio.</div>
+  </section>
+</body>
+</html>
